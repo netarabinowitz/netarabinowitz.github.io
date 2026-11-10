@@ -131,11 +131,9 @@ div.container {
 
 body {
 	background-color: rgb(133, 150, 114);
-	/*font-weight: 400;*/
 	font-family: adelphi-pe-variable, sans-serif;
 	font-style: normal;
 	font-variation-settings: "opsz" 6, "slnt" 0, "wght" 300;
-	/*font-style: normal;*/
 }
 
 main {
