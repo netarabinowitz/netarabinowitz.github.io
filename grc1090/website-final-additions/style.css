@@ -1,0 +1,440 @@
+/*CSS DOCUMENT*/
+
+html,
+body,
+div,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+}
+
+/*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
+
+
+div.home-container {
+	background: url(FinalBackgroundHomeIMG.jpeg);
+	background-size: cover;
+	position: relative;
+	min-height: 100vh;
+	max-width: 85em;
+	margin: auto;
+}
+
+div.container {
+	position: relative;
+	min-height: 100vh;
+	max-width: 85em;
+	background-color: rgb(228, 232, 227);
+	margin: auto;
+}
+
+@media screen and (min-width: 60em) {
+	article {
+		max-width: 40em;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+	nav ul li {
+		display: inline-block;
+		margin-left: 15px;
+	}
+
+	main.menu ul {
+		display: grid;
+		grid-template-columns: auto auto;
+		gap: 0em 5em;
+
+	}
+
+	p.slogan {
+		max-width: 28em;
+
+	}
+}
+
+
+
+/* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
+
+body {
+	background-color: rgb(175, 191, 156);
+	font-family: adelphi-pe-variable, sans-serif;
+	font-style: normal;
+	font-variation-settings: "opsz" 6, "slnt" 0, "wght" 300;
+	line-height: 1.5;
+}
+
+main {
+	padding: 0.5em 2em 10em;
+	/*background-color: rgb(246, 246, 246);*/
+	color: rgb(61, 72, 48);
+}
+
+img {
+	width: 100%;
+	/*Please leave this line.*/
+	display: block;
+}
+
+/*.menu-section-img {
+	height: 200px;
+	object-fit: cover;
+}*/
+
+main.menu img:not(.cardphoto img) {
+	width: 100%;
+	height: 500px;
+	object-fit: cover;
+	border-radius: 0.25rem;
+}
+
+header {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	background: rgb(175, 191, 156);
+	padding: 1em 1.5em;
+	margin-bottom: 2em;
+
+}
+
+header nav {
+	order: 1;
+	align-self: flex-end;
+}
+
+header h1 {
+	order: 2;
+	align-self: flex-start;
+	width: auto;
+	padding-top: 0;
+}
+
+h1 {
+	width: 85%;
+	padding-top: 2.5em;
+}
+
+h2,
+h3,
+h4 {
+	font-weight: bold;
+	font-family: adelphi-pe-variable, sans-serif;
+	font-style: normal;
+	font-variation-settings: "opsz" 6, "slnt" 0, "wght" 500;
+}
+
+h2 {
+	font-size: 2em;
+	margin: 1em 0em 0em;
+}
+
+h3 {
+	font-size: 1.5em;
+	margin: 1em 0 1em;
+}
+
+
+a {
+	text-decoration: none;
+}
+
+nav ul {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-end;
+	gap: 0.5rem 1rem;
+	text-align: right;
+}
+
+ul li {
+	list-style-type: none;
+	margin: 1em 0em;
+
+}
+
+figure {
+	margin-bottom: 0em;
+}
+
+main.menu ul {
+	margin: 0em 0em;
+}
+
+main.menu ul li {
+	margin: 2em 0em 1em;
+	display: grid;
+	grid-template-columns: auto auto;
+	grid-template-rows: auto auto;
+}
+
+p {
+	margin: 1em 0em 1em;
+}
+
+p.description {
+	grid-column: 1/3;
+	margin: 0em;
+}
+
+p.price {
+	grid-row: 1/3;
+	grid-column: 2/3;
+	color: rgb(61, 72, 48);
+	text-align: right;
+	margin: 0em;
+}
+
+nav ul li {
+	text-transform: uppercase;
+	font-weight: bold;
+	margin-bottom: 1.5em;
+	text-align: right;
+	list-style-type: none;
+}
+
+nav ul li a {
+	color: rgb(61, 72, 48);
+	background-color: rgb(175, 191, 156);
+	padding: 10px;
+	border-radius: 0.25rem;
+	text-decoration: none;
+	font-family: adelphi-pe-variable, sans-serif;
+	font-style: normal;
+	font-variation-settings: "opsz" 6, "slnt" 0, "wght" 900;
+	transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus-visible {
+	background-color: rgb(61, 72, 48);
+	color: rgb(228, 232, 227);
+}
+
+a:focus {
+
+	outline: none;
+
+	outline: #3D4830 dotted 1.5px;
+
+}
+
+nav ul li.selected a {
+	color: rgb(228, 232, 227);
+	background-color: rgb(61, 72, 48);
+}
+
+p.slogan {
+	font-size: 2em;
+	font-family: the-henston, sans-serif;
+	font-style: italic;
+	font-weight: 700;
+	padding-top: 1em;
+	margin: 1em 0em 3em;
+	color: rgb(61, 72, 48);
+}
+
+/*61, 72, 48*/
+
+footer {
+	position: absolute;
+	bottom: 0;
+	width: 100%;
+	height: 3rem;
+	box-sizing: border-box;
+	padding: .5em .5em;
+	background-color: rgb(175, 191, 156);
+}
+
+address {
+	color: rgb(61, 72, 48);
+	margin-top: 0em;
+	padding: 0.5em 0em;
+	font-weight: bold;
+	font-family: adelphi-pe-variable, sans-serif;
+	font-style: normal;
+	font-variation-settings: "opsz" 6, "slnt" 0, "wght" 400;
+
+}
+
+
+article {
+	margin-top: 4em;
+}
+
+address p {
+	margin: 0em;
+
+}
+
+footer p {
+	margin: 0;
+	color: rgb(61, 72, 48);
+	font-weight: bold;
+	font-family: adelphi-pe-variable, sans-serif;
+	font-style: normal;
+	font-variation-settings: "opsz" 6, "slnt" 0, "wght" 400;
+}
+
+/* Code for cards */
+
+.cardphoto img {
+	display: block;
+	max-width: 100%;
+	/* makes image responsive if needed but makes sure it doesn't stretch */
+}
+
+/* make the Section class cards here.  */
+
+.cards {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin-bottom: 50px;
+	margin-top: 2em;
+}
+
+/* make the card flex. The default is row so change flex direction to vertical. */
+.card {
+	background-color: white;
+	display: flex;
+	flex-direction: column;
+	margin: 10px;
+	min-width: 250px;
+	max-width: 350px;
+	border-radius: 0.5rem;
+	border-style: solid;
+	border-width: 1px;
+	border-color: gray;
+	box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
+	position: relative;
+	top: 0;
+}
+
+.card:hover {
+	transition: all 0.1s ease-in;
+	/*top: -2px;
+	box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);*/
+}
+
+.cardphoto {
+	max-height: 250px;
+	overflow: hidden;
+}
+
+.cardarticle {
+	padding: 2.5rem;
+	margin-bottom: 3rem;
+	flex-grow: 1;
+	margin-top: 0em;
+
+}
+
+/* typography */
+.cardh3 {
+	font-size: 2rem;
+	margin: 0;
+	color: rgb(61, 72, 48);
+}
+
+.card p {
+	font-size: 1rem;
+	line-height: 1.5;
+}
+
+.card footer {
+	font-size: 1.2rem;
+	font-weight: bold;
+	color: rgb(61, 72, 48);
+	text-transform: uppercase;
+	margin: 0;
+	text-align: center;
+}
+
+.cardh3 h3 {
+	color: #444;
+}
+
+.card p {
+	color: rgb(61, 72, 48);
+}
