@@ -248,20 +248,20 @@ main.menu ul li {
 	grid-template-rows: auto auto;
 }
 
-main.menu h3 {
-  display: flex;
-  align-items: center;
-  gap: 1em;
-  margin: 2.2em 0 1em;
+main.menu h3:not(.cardh3) {
+	display: flex;
+	align-items: center;
+	gap: 1em;
+	margin: 2.2em 0 1em;
 }
 
-main.menu h3::before,
-main.menu h3::after {
-  content: "";
-  flex: 1;
-  height: 3px;
-  background-color: rgb(61, 72, 48);
-  opacity: 0.4;
+main.menu h3:not(.cardh3)::before,
+main.menu h3:not(.cardh3)::after {
+	content: "";
+	flex: 1;
+	height: 3px;
+	background-color: rgb(61, 72, 48);
+	opacity: 0.4;
 }
 
 p {
